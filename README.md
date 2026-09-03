@@ -1,9 +1,4 @@
 # Aircraft-Design
-from pathlib import Path
-
-readme = r"""# Long-Range Hydrogen Transport UAV
-
-## AEE 468 Aircraft Design Project
 
 This repository contains the conceptual design and MATLAB sizing tools for a **large unmanned hydrogen transport aircraft** intended to move hydrogen over long distances while minimizing transportation cost per delivered ton-mile.
 
